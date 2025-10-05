@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+
+<html>
+    <head>
+        <meta charset="utf-8" />
+        <title>CSV a MySQL</title>
+    </head>
+
+    <body>
+        <h1>Carica CSV → MySQL</h1>
+        <form method="POST" enctype="multipart/form-data" action="/api/upload">
+            <input type="file" name="csv" accept=".csv,text/csv" required />
+            <input
+                type="text"
+                name="table"
+                placeholder="Nome tabella (opzionale)"
+            />
+            <button type="submit">Carica</button>
+        </form>
+    </body>
+</html>
